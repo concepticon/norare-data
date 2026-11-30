@@ -78,7 +78,6 @@ CONCEPTICON_ID	CONCEPTICON_GLOSS	FRENCH	FRENCH_EMOTION_POLARITY	FRENCH_JOY_ASSOC
 1121	SECRET	secret	negative	0	1	0	0	1	0	12425
 1122	WAGES	salaire	positive	0	0	0	0	0	0	12050
 1123	PREGNANT	enceinte	positive	0	0	0	0	0	0	5804
-1124	PIPE	tuyau	positive	0	0	0	0	0	0	13703
 1125	BALD	chauve	negative	0	0	1	0	0	1	3564
 1127	SEND	envoyer	positive	0	0	0	0	0	0	555
 1129	PAINFUL	douloureux	negative	0	1	1	1	0	1	485
@@ -742,6 +741,7 @@ CONCEPTICON_ID	CONCEPTICON_GLOSS	FRENCH	FRENCH_EMOTION_POLARITY	FRENCH_JOY_ASSOC
 2506	LOOSE	lâche	negative	0	1	1	1	0	1	8370
 251	SHARPEN (SOMETHING)	aiguiser	positive	0	1	0	1	0	0	42
 2524	JOY	joie	positive	1	0	0	0	0	0	8271
+2525	LABOUR (EFFORT)	effort	positive	0	0	0	0	0	0	5522
 2526	POWER	puissance	positive	0	0	0	0	0	0	11043
 2527	ABILITY	aptitude	positive	0	0	0	0	0	0	2247
 2531	BROAD	vaste	positive	0	0	0	0	0	0	13814
@@ -1024,10 +1024,79 @@ CONCEPTICON_ID	CONCEPTICON_GLOSS	FRENCH	FRENCH_EMOTION_POLARITY	FRENCH_JOY_ASSOC
 4023	VIOLIN	violon	positive	0	0	0	0	0	0	13978
 4024	SAXOPHONE	saxophone	positive	0	0	0	0	0	0	12202
 4036	GARBAGE CAN	poubelle	negative	0	0	0	0	0	1	10674
+4038	FUNNY	marrant	positive	1	0	0	0	0	0	8865
+4039	CRYSTAL	cristal	positive	0	0	0	0	0	0	4448
 404	ALCOHOL (FERMENTED DRINK)	alcool	negative	0	0	0	0	0	0	1955
+4040	WISDOM	sagesse	positive	0	0	0	0	0	0	12038
+4041	SALAD	salade	negative	0	0	0	0	0	0	12049
+4042	PLANET	planète	positive	0	0	0	0	0	0	10446
+4044	INFORMATION	information	positive	0	0	0	0	0	0	7928
+4049	JUSTICE	justice	positive	0	0	0	0	0	0	8325
+4050	SAILOR	marin	positive	0	0	0	0	0	0	8851
+4051	BEAUTY	beauté	positive	1	0	0	0	0	0	2778
+4053	MODEST	modeste	positive	0	0	1	0	0	0	995
+4054	MELODY	chant	positive	0	0	0	1	1	0	3492
+4055	DRESSER	commode	positive	1	0	0	0	0	0	267
+4056	CHAOS	chaos	negative	0	1	1	1	0	0	3497
+4057	ANGEL	ange	positive	0	0	0	0	1	0	2119
+4059	PALACE	palais	positive	0	0	0	0	0	0	9875
+4060	PASSION	passion	negative	0	0	0	0	0	0	10040
+4061	PARSLEY	persil	positive	0	0	0	0	0	0	10221
+4063	PLUM	prune	positive	0	0	0	0	0	0	11015
+4064	RUBBER	gomme	negative	0	0	0	0	0	0	7125
+4066	POVERTY	pauvreté	negative	0	1	1	1	0	1	10082
+4067	ARROGANT	arrogant	negative	0	0	0	1	0	1	2330
+4069	HUMBLE	humble	positive	0	0	1	0	0	1	7513
+4071	THEFT	vol	negative	0	1	1	1	1	1	14031
+4072	DRAWER	tiroir	positive	0	0	0	0	0	0	13349
+4073	WHEELBARROW	brouette	positive	0	0	0	0	0	1	3085
+4075	MOMENT	moment	positive	0	0	0	0	0	0	9224
+4076	DEVELOPMENT	développement	positive	0	0	0	0	0	0	5054
+4077	TRIANGLE	triangle	positive	0	0	0	0	0	0	13605
+4078	QUALITY	qualité	positive	0	0	0	0	0	0	11090
+4079	LIGHTHOUSE	phare	positive	0	0	0	0	0	0	10319
+4080	TITLE	titre	positive	0	0	0	0	0	0	13353
+4081	FRAUD	supercherie	negative	0	1	1	1	1	1	1467
+4085	SAFETY	sécurité	positive	0	0	0	0	0	0	12438
+4086	FREEDOM	liberté	positive	0	0	0	0	1	0	8513
+4087	INTELLIGENCE	intelligence	positive	0	1	0	0	0	0	8064
+4088	SEAT	siège	positive	0	1	1	1	1	0	12551
+4092	TRAITOR	traître	negative	0	1	1	1	1	1	1512
+4094	ART	art	positive	0	0	1	0	1	0	2335
+4095	SCIENCE	science	positive	0	0	0	0	0	0	12221
+4096	LONELY	solitaire	negative	0	1	1	1	0	1	12649
 41	IGNORE	ignorer	negative	0	0	1	0	0	1	7577
 410	YAM	igname	positive	0	0	0	0	0	0	7573
+4106	STIFF	rigide	negative	0	0	0	1	0	0	11847
+4110	CANCER (DISEASE)	cancer	negative	0	1	1	1	0	1	3247
+4112	COMFORT	confort	positive	0	0	0	0	0	0	4045
+4113	OPINION	opinion	positive	0	0	0	0	0	0	9738
+4114	INDUSTRY	industrie	positive	0	0	0	0	0	0	7860
+4115	DESTRUCTION	destruction	negative	0	1	1	1	0	0	5013
+4116	COTTAGE	chalet	positive	0	0	0	0	0	0	3461
+4117	CORRIDOR	couloir	positive	0	0	0	0	0	0	4309
+4118	CONFIDENCE	confiance	positive	0	1	0	0	0	0	4024
+4119	REALITY	réalité	positive	0	0	0	0	0	0	11353
+4120	REWARD	récompense	positive	0	0	0	0	1	0	11407
+4123	COMPETENCE	compétence	positive	0	0	0	0	0	0	272
+4129	CANARY	canari	positive	0	0	0	0	0	0	3246
+4130	CHALK	craie	positive	0	0	0	0	0	0	4382
+4135	JAR	bocal	positive	0	0	0	0	0	0	2916
+4136	MEDAL	médaille	positive	0	0	0	0	1	0	8937
+4144	TRACTOR	tracteur	positive	0	0	0	0	0	0	13475
+4149	APARTMENT	appartement	positive	0	0	0	0	0	0	2206
+4154	CATHEDRAL	cathédrale	positive	0	0	0	0	0	0	3372
+4155	CHAPEL	chapelle	positive	0	0	0	0	0	0	3501
+4157	CLARINET	clarinette	positive	0	0	0	0	0	0	3712
+4158	CORK	bouchon	positive	0	0	0	0	0	0	2974
+4161	HOSE	tuyau	positive	0	0	0	0	0	0	13703
+4166	FOOTBALL (GAME OR OBJECT)	football	positive	0	0	0	0	0	0	6753
+4169	BASKETBALL (GAME OR OBJECT)	basket	positive	0	0	0	0	0	0	2743
+4173	SINGER	chanteur	positive	0	0	0	0	0	0	220
+4179	CUBE	cube	negative	0	0	0	1	0	0	4488
 418	FOR A LONG TIME	longue	positive	0	0	0	0	0	0	904
+4180	FACTORY	usine	negative	0	0	0	0	0	0	13750
+4182	CREATE	créer	positive	1	0	0	0	0	0	4413
 419	SEVERE	méchant	negative	0	1	1	1	0	1	8933
 430	TWIST	tordre	negative	0	1	0	1	0	0	13406
 44	INJURE	blesser	negative	0	1	1	1	0	1	2892

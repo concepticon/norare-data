@@ -1,7 +1,8 @@
+import collections
+
 import igraph
 import networkx as nx
 from lingpy.convert.graph import igraph2networkx
-import collections
 
 
 def download(dataset):

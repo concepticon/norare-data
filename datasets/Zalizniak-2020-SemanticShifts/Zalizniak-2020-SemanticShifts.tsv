@@ -580,7 +580,7 @@ Zalizniak-2020-2590-578	578	1123	PREGNANT	pregnant	578	"[{""ID"": ""Zalizniak-20
 Zalizniak-2020-2590-579	579			power, authority	579	"[{""ID"": ""Zalizniak-2020-2590-173"", ""NAME"": ""strength"", ""Weight"": ""11""}, {""ID"": ""Zalizniak-2020-2590-1434"", ""NAME"": ""sentence (by a court)"", ""Weight"": ""1""}]"	"[{""ID"": ""Zalizniak-2020-2590-239"", ""NAME"": ""country, land"", ""Weight"": ""4""}]"	3	1
 Zalizniak-2020-2590-580	580	653	PLANT (VEGETATION)	plant (biol.)	580	"[{""ID"": ""Zalizniak-2020-2590-748"", ""NAME"": ""to insert"", ""Weight"": ""2""}]"	"[{""ID"": ""Zalizniak-2020-2590-1749"", ""NAME"": ""drug, medicine"", ""Weight"": ""7""}, {""ID"": ""Zalizniak-2020-2590-1019"", ""NAME"": ""(gun)powder"", ""Weight"": ""7""}]"	3	7
 Zalizniak-2020-2590-581	581	1853	DOVE	pigeon (Columba)	581	"[{""ID"": ""Zalizniak-2020-2590-84"", ""NAME"": ""blue"", ""Weight"": ""4""}]"	"[{""ID"": ""Zalizniak-2020-2590-1588"", ""NAME"": ""maize"", ""Weight"": ""3""}, {""ID"": ""Zalizniak-2020-2590-2292"", ""NAME"": ""moth"", ""Weight"": ""2""}]"	3	2
-Zalizniak-2020-2590-582	582	1614	SUMMIT	peak of mountain	582	"[{""ID"": ""Zalizniak-2020-2590-5"", ""NAME"": ""head"", ""Weight"": ""21""}, {""ID"": ""Zalizniak-2020-2590-1780"", ""NAME"": ""crown of the head"", ""Weight"": ""7""}, {""ID"": ""Zalizniak-2020-2590-461"", ""NAME"": ""crown (n.)"", ""Weight"": ""1""}]"	[]	3	1
+Zalizniak-2020-2590-582	582	2205	PEAK	peak of mountain	582	"[{""ID"": ""Zalizniak-2020-2590-5"", ""NAME"": ""head"", ""Weight"": ""21""}, {""ID"": ""Zalizniak-2020-2590-1780"", ""NAME"": ""crown of the head"", ""Weight"": ""7""}, {""ID"": ""Zalizniak-2020-2590-461"", ""NAME"": ""crown (n.)"", ""Weight"": ""1""}]"	[]	3	1
 Zalizniak-2020-2590-583	583	540	PALATE	palate	583	"[{""ID"": ""Zalizniak-2020-2590-44"", ""NAME"": ""sky"", ""Weight"": ""6""}, {""ID"": ""Zalizniak-2020-2590-14"", ""NAME"": ""nose"", ""Weight"": ""1""}, {""ID"": ""Zalizniak-2020-2590-917"", ""NAME"": ""gum, gingiva"", ""Weight"": ""1""}]"	[]	3	1
 Zalizniak-2020-2590-584	584	735	OWL	owl	584	"[{""ID"": ""Zalizniak-2020-2590-353"", ""NAME"": ""ugly, unpleasant"", ""Weight"": ""1""}, {""ID"": ""Zalizniak-2020-2590-845"", ""NAME"": ""raven"", ""Weight"": ""1""}, {""ID"": ""Zalizniak-2020-2590-479"", ""NAME"": ""witch, sorceress"", ""Weight"": ""2""}]"	[]	3	2
 Zalizniak-2020-2590-585	585	197	OTHER	other	585	"[{""ID"": ""Zalizniak-2020-2590-345"", ""NAME"": ""wrong"", ""Weight"": ""1""}]"	"[{""ID"": ""Zalizniak-2020-2590-2368"", ""NAME"": ""hostile"", ""Weight"": ""1""}, {""ID"": ""Zalizniak-2020-2590-98"", ""NAME"": ""left"", ""Weight"": ""1""}]"	3	1
@@ -605,7 +605,7 @@ Zalizniak-2020-2590-603	603	489	KIDNEY	kidney	603	"[{""ID"": ""Zalizniak-2020-25
 Zalizniak-2020-2590-604	604	1472	KEY	key (of a door)	604	"[{""ID"": ""Zalizniak-2020-2590-1597"", ""NAME"": ""lock (n.)"", ""Weight"": ""1""}, {""ID"": ""Zalizniak-2020-2590-1439"", ""NAME"": ""screw, screw-bolt"", ""Weight"": ""1""}]"	"[{""ID"": ""Zalizniak-2020-2590-2494"", ""NAME"": ""clavicle"", ""Weight"": ""4""}]"	3	1
 Zalizniak-2020-2590-605	605	999	JOINT	joint, articulation	605	"[{""ID"": ""Zalizniak-2020-2590-1443"", ""NAME"": ""sapling"", ""Weight"": ""0""}]"	"[{""ID"": ""Zalizniak-2020-2590-693"", ""NAME"": ""tribe"", ""Weight"": ""4""}, {""ID"": ""Zalizniak-2020-2590-2402"", ""NAME"": ""generation"", ""Weight"": ""5""}]"	3	5
 Zalizniak-2020-2590-606	606	220	INTACT	intact	606	"[{""ID"": ""Zalizniak-2020-2590-38"", ""NAME"": ""healthy"", ""Weight"": ""7""}]"	"[{""ID"": ""Zalizniak-2020-2590-1532"", ""NAME"": ""normal"", ""Weight"": ""2""}, {""ID"": ""Zalizniak-2020-2590-135"", ""NAME"": ""pure"", ""Weight"": ""1""}]"	3	1
-Zalizniak-2020-2590-607	607	535	INFLATED	inflated	607	[]	"[{""ID"": ""Zalizniak-2020-2590-1473"", ""NAME"": ""proud"", ""Weight"": ""7""}, {""ID"": ""Zalizniak-2020-2590-47"", ""NAME"": ""empty"", ""Weight"": ""1""}, {""ID"": ""Zalizniak-2020-2590-2432"", ""NAME"": ""false"", ""Weight"": ""1""}]"	3	1
+Zalizniak-2020-2590-607	607	535	INFLATED	inflated	607	[]	"[{""ID"": ""Zalizniak-2020-2590-1473"", ""NAME"": ""proud"", ""Weight"": ""7""}, {""ID"": ""Zalizniak-2020-2590-47"", ""NAME"": ""empty"", ""Weight"": ""1""}, {""ID"": ""Zalizniak-2020-2590-2432"", ""NAME"": ""FALSE"", ""Weight"": ""1""}]"	3	1
 Zalizniak-2020-2590-608	608	1765	IN VAIN	in vain	608	"[{""ID"": ""Zalizniak-2020-2590-85"", ""NAME"": ""bad"", ""Weight"": ""2""}, {""ID"": ""Zalizniak-2020-2590-929"", ""NAME"": ""free of charge"", ""Weight"": ""15""}, {""ID"": ""Zalizniak-2020-2590-1363"", ""NAME"": ""sudden"", ""Weight"": ""0""}]"	[]	3	0
 Zalizniak-2020-2590-609	609	942	HONEY	honey	609	"[{""ID"": ""Zalizniak-2020-2590-122"", ""NAME"": ""yellow"", ""Weight"": ""1""}, {""ID"": ""Zalizniak-2020-2590-187"", ""NAME"": ""honey mushroom (Armillaria mellea)"", ""Weight"": ""1""}]"	"[{""ID"": ""Zalizniak-2020-2590-295"", ""NAME"": ""sweet (taste)"", ""Weight"": ""3""}]"	3	1
 Zalizniak-2020-2590-610	610	1265	HIGH	high (location)	610	"[{""ID"": ""Zalizniak-2020-2590-320"", ""NAME"": ""high (size)"", ""Weight"": ""1""}]"	"[{""ID"": ""Zalizniak-2020-2590-1473"", ""NAME"": ""proud"", ""Weight"": ""5""}, {""ID"": ""Zalizniak-2020-2590-2281"", ""NAME"": ""of high rank"", ""Weight"": ""6""}]"	3	1
@@ -1482,7 +1482,7 @@ Zalizniak-2020-2590-1480	1480			pottery fragment	1480	"[{""ID"": ""Zalizniak-202
 Zalizniak-2020-2590-1481	1481	3732	POMEGRANATE	pomegranate	1481	"[{""ID"": ""Zalizniak-2020-2590-1451"", ""NAME"": ""ruby (stone)"", ""Weight"": ""1""}]"	[]	1	1
 Zalizniak-2020-2590-1482	1482			pole	1482	"[{""ID"": ""Zalizniak-2020-2590-179"", ""NAME"": ""oak"", ""Weight"": ""2""}]"	[]	1	2
 Zalizniak-2020-2590-1483	1483	888	POISONOUS	poisonous	1483	[]	"[{""ID"": ""Zalizniak-2020-2590-2220"", ""NAME"": ""sarcastic"", ""Weight"": ""5""}]"	1	5
-Zalizniak-2020-2590-1484	1484	541	POETRY	poetry	1484	[]	"[{""ID"": ""Zalizniak-2020-2590-2432"", ""NAME"": ""false"", ""Weight"": ""1""}]"	1	1
+Zalizniak-2020-2590-1484	1484	541	POETRY	poetry	1484	[]	"[{""ID"": ""Zalizniak-2020-2590-2432"", ""NAME"": ""FALSE"", ""Weight"": ""1""}]"	1	1
 Zalizniak-2020-2590-1485	1485	1045	POET	poet	1485	"[{""ID"": ""Zalizniak-2020-2590-224"", ""NAME"": ""mad"", ""Weight"": ""1""}]"	[]	1	1
 Zalizniak-2020-2590-1486	1486			pod	1486	"[{""ID"": ""Zalizniak-2020-2590-1425"", ""NAME"": ""sheath"", ""Weight"": ""3""}]"	[]	1	3
 Zalizniak-2020-2590-1487	1487	4063	PLUM	plum	1487	"[{""ID"": ""Zalizniak-2020-2590-1507"", ""NAME"": ""peach"", ""Weight"": ""9""}]"	[]	1	9
@@ -2030,7 +2030,7 @@ Zalizniak-2020-2590-2028	2028			to mock (at)	2028	[]	[]	0	3
 Zalizniak-2020-2590-2029	2029			to meet accidentally	2029	[]	[]	0	1
 Zalizniak-2020-2590-2030	2030	556	MARRY OFF	to marry off (a daughter)	2030	[]	[]	0	4
 Zalizniak-2020-2590-2031	2031			to manage to do smth	2031	[]	[]	0	1
-Zalizniak-2020-2590-2032	2032	734	MAKE	to make, create	2032	[]	[]	0	1
+Zalizniak-2020-2590-2032	2032	4182	CREATE	to make, create	2032	[]	[]	0	1
 Zalizniak-2020-2590-2033	2033			to make disordered	2033	[]	[]	0	1
 Zalizniak-2020-2590-2034	2034			to make a telephone call	2034	[]	[]	0	5
 Zalizniak-2020-2590-2035	2035			to make a move (in a game)	2035	[]	[]	0	1
@@ -2430,7 +2430,7 @@ Zalizniak-2020-2590-2428	2428			fertile (soil)	2428	[]	[]	0	6
 Zalizniak-2020-2590-2429	2429			fatless	2429	[]	[]	0	4
 Zalizniak-2020-2590-2430	2430			fantastic monster	2430	[]	[]	0	1
 Zalizniak-2020-2590-2431	2431			false, wrong	2431	[]	[]	0	5
-Zalizniak-2020-2590-2432	2432	3069	FALSE	false	2432	[]	[]	0	3
+Zalizniak-2020-2590-2432	2432	3069	FALSE	FALSE	2432	[]	[]	0	3
 Zalizniak-2020-2590-2433	2433			eyebright (Euphrasia officinalis)	2433	[]	[]	0	1
 Zalizniak-2020-2590-2434	2434			eye of typhoon	2434	[]	[]	0	3
 Zalizniak-2020-2590-2435	2435			extortioner	2435	[]	[]	0	1
