@@ -5,6 +5,7 @@ def download(dataset):
         'https://figshare.com/ndownloader/articles/19328939/versions/8',
         'MultiPic.zip',
         'MultiPic Dataset Open Materials.csv',
+        force_download=False,
     )
 
 

@@ -1,13 +1,13 @@
 def download(dataset):
     dataset.download_file(
-        'https://mst-cbs.polyu.edu.hk/Database/HK_norm_2021.xlsx',
-        'HK_norm_2021.xlsx'
+        'https://www.polyu.edu.hk/lst/st-resources/Database/HK_RatingsNorm_2022.xlsx',
+        'HK_RatingsNorm_2022.xlsx'
     )
 
 
 def map(dataset, concepticon, mappings):
     dataset.extract_data(
-        'HK_norm_2021.xlsx',
+        'HK_RatingsNorm_2022.xlsx',
         concepticon,
         mappings,
         gloss='CHINESE',

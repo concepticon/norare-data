@@ -11,13 +11,15 @@ def download(dataset):
 
     ctx = ssl.create_default_context(ssl.Purpose.SERVER_AUTH)
     ctx.options |= 0x4 
+    file_path = save_dir / FILE_NAME
+    if file_path.exists():
+        return
 
     req = Request(URL, headers={"User-Agent": "Mozilla/5.0"})
 
     with urlopen(req, context=ctx) as resp:
         content = resp.read()
 
-    file_path = save_dir / FILE_NAME
 
     with open(file_path, "wb") as f:
         f.write(content)

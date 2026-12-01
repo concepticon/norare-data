@@ -7,6 +7,7 @@ def download(dataset):
         'Concretenss Ratings of 9877 Two Character Chinese Words.rar',
         'Concretenss Ratings of 9877 Two Character Chinese Words.xlsx',
         cls=rarfile.RarFile,
+        force_download=False,
     )
 
 

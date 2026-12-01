@@ -269,7 +269,6 @@ CONCEPTICON_ID	CONCEPTICON_GLOSS	ITALIAN	ENGLISH	ITALIAN_AOA_MEAN	ITALIAN_POS	LI
 1563	PYTHON	pitone	python	7.8	n	1337
 1564	LAZY	pigro	lazy	7.96	a	1325
 1565	HEAVEN	cielo	heaven	3.92	n	376
-1566	GUN	carabina	rifle	9.833333333333334	n	307
 1567	DOOR	porta	door	4.64	n	1357
 1569	CHEESE	formaggio	cheese	4.64	n	696
 1572	SURPRISED	sorpreso	surprised	6.4	a	1654
@@ -313,7 +312,6 @@ CONCEPTICON_ID	CONCEPTICON_GLOSS	ITALIAN	ENGLISH	ITALIAN_AOA_MEAN	ITALIAN_POS	LI
 1645	SHORT	corto	short	4.56	a	458
 1646	GIRL	ragazza	girl	4.88	n	1430
 1648	ANVIL	incudine	anvil	8.32	n	858
-1650	WATCH	guardia	watch	5.88	n	821
 1653	BLIND	cieco	blind	5.96	a	375
 1654	LIGHTNING	fulmine	lightning	5.88	n	718
 1655	BLINK	occhiolino	wink	6.6	n	1165
@@ -328,7 +326,6 @@ CONCEPTICON_ID	CONCEPTICON_GLOSS	ITALIAN	ENGLISH	ITALIAN_AOA_MEAN	ITALIAN_POS	LI
 1674	POOR	povero	poor	5.48	a	1368
 1680	HELMET	elmo	helmet	9.44	n	580
 1682	GUILTY	colpevole	guilty	7.64	a	414
-1687	PRAISE	lode	praise	7.68	n	967
 1711	TELL	raccontare	to tell	4.8	v	1425
 1726	WET	bagnato	wet	3.32	a	163
 1728	ROTTEN	marcio	rotten	8.76	a	1022
@@ -663,9 +660,9 @@ CONCEPTICON_ID	CONCEPTICON_GLOSS	ITALIAN	ENGLISH	ITALIAN_AOA_MEAN	ITALIAN_POS	LI
 3325	PEARL	perla	pearl	6.52	n	1294
 3334	RITE	rito	rite	8.08	n	1489
 3336	FUNERAL	funerale	funeral	6.08	n	721
+3349	WRISTWATCH	guardia	watch	5.88	n	821
 3357	CUPBOARD	credenza	cupboard	5.96	n	466
 336	PADLOCK	lucchetto	padlock	6.2	n	970
-3375	PATIENT (SICK PERSON)	paziente	patient	8.56	a	1271
 3376	ROBBER	rapinatore	robber	7.72	n	1441
 338	RAKE	rastrello	rake	5.76	n	1444
 3382	PEACOCK	pavone	peacock	6.76	n	1270
@@ -681,6 +678,7 @@ CONCEPTICON_ID	CONCEPTICON_GLOSS	ITALIAN	ENGLISH	ITALIAN_AOA_MEAN	ITALIAN_POS	LI
 3423	DRILL	trapano	drill	8.44	n	1817
 3425	JOKE	scherzo	joke	4.8	n	1554
 344	TREE TRUNK	tronco	trunk	5.44	n	1830
+3455	COMMEND	lode	praise	7.68	n	967
 3458	SILENCE	silenzio	silence	4.48	n	1621
 3460	BEACH	spiaggia	beach	3.96	n	1673
 3468	KINDNESS	gentilezza	kindness	6.32	n	751
@@ -701,6 +699,7 @@ CONCEPTICON_ID	CONCEPTICON_GLOSS	ITALIAN	ENGLISH	ITALIAN_AOA_MEAN	ITALIAN_POS	LI
 3667	LOST	perso	lost	4.72	a	1295
 367	RIDE	giostra	ride	4.08	n	776
 3675	ZEBRA	zebra	zebra	4.44	n	1947
+3704	ODOR (SMELL)	fetore	stench	8.4	n	655
 3719	MARMOT	marmotta	marmot	7.32	n	1028
 3722	FLAMINGO	fenicottero	flamingo	7.92	n	645
 3723	NIGHTINGALE	usignolo	nightingale	7.04	n	1863
@@ -743,6 +742,7 @@ CONCEPTICON_ID	CONCEPTICON_GLOSS	ITALIAN	ENGLISH	ITALIAN_AOA_MEAN	ITALIAN_POS	LI
 3881	PISTOL	pistola	pistol	5.48	n	1336
 3882	ROSE	rosa	rose	4.04	n	1501
 3883	NOISY	rumoroso	noisy	5.44	a	1513
+3884	PATIENT	paziente	patient	8.56	a	1271
 3888	SKUNK	puzzola	skunk	6.92	n	1416
 3897	NATURE	natura	nature	4.2	n	1125
 390	PUNISHMENT	punizione	punishment	4.72	n	1409
@@ -751,9 +751,9 @@ CONCEPTICON_ID	CONCEPTICON_GLOSS	ITALIAN	ENGLISH	ITALIAN_AOA_MEAN	ITALIAN_POS	LI
 3915	PRIDE	orgoglio	pride	9.76	n	1192
 3916	PLEASURE	piacere	pleasure	7.64	n	1308
 3917	DEVIL	diavolo	devil	5.72	n	515
-3929	BRAZILIAN CEDAR	cedro	cedar	8.666666666666666	n	344
 3948	SHOTGUN	fucile	shotgun	6.68	n	717
 395	PILL	pillola	pill	7.16	n	1326
+3952	REFRIGERATOR	frigorifero	fridge	4.2	n	713
 3960	IDENTITY	identità	identity	9.12	n	832
 3965	TRAUMA	trauma	trauma	8.68	n	1820
 3967	CONTENT	contenuto	contents	8.2	n	438
@@ -785,6 +785,79 @@ CONCEPTICON_ID	CONCEPTICON_GLOSS	ITALIAN	ENGLISH	ITALIAN_AOA_MEAN	ITALIAN_POS	LI
 4028	ASHTRAY	posacenere	ashtray	8.12	n	1361
 4033	ELEVATOR	ascensore	elevator	5.88	n	114
 4035	SWEATER	maglia	sweater	4.44	n	990
+4039	CRYSTAL	cristallo	crystal	7.52	n	473
+4041	SALAD	insalata	salad	4.36	n	883
+4042	PLANET	pianeta	planet	6.04	n	1309
+4048	INHABITANT	abitante	inhabitant	7.76	n	8
+4049	JUSTICE	giustizia	justice	8.84	n	785
+4051	BEAUTY	bellezza	beauty	5.36	n	192
+4052	INDIFFERENT	indifferente	indifferent	9.32	a	861
+4053	MODEST	modesto	modest	9.24	a	1080
+4054	MELODY	melodia	melody	7	n	1046
+4055	DRESSER	comò	dresser	6.08	n	422
+4056	CHAOS	caos	chaos	7.48	n	296
+4057	ANGEL	angelo	angel	5.12	n	74
+4058	ACCIDENT	incidente	accident	6.28	n	855
+4059	PALACE	palazzo	palace	5.88	n	1221
+4060	PASSION	passione	passion	7.64	n	1258
+4062	FUN	divertimento	fun	5.458333333333333	n	547
+4063	PLUM	prugna	plum	5.56	n	1399
+4064	RUBBER	gomma	rubber	4.68	n	796
+4066	POVERTY	povertà	poverty	6.56	n	1369
+4067	ARROGANT	arrogante	arrogant	7.88	a	110
+4069	HUMBLE	umile	humble	8.28	a	1851
+4070	ROCKET	razzo	rocket	6.84	n	1447
+4071	THEFT	furto	theft	7.64	n	727
+4072	DRAWER	cassetto	drawer	5.08	n	333
+4073	WHEELBARROW	carriola	wheelbarrow	5.76	n	322
+4075	MOMENT	momento	moment	5.96	n	1084
+4078	QUALITY	pregio	quality	7.76	n	1376
+4079	LIGHTHOUSE	faro	lighthouse	6.96	n	629
+4081	FRAUD	truffa	fraud	9.92	n	1835
+4082	ABUNDANCE	abbondanza	abundance	6.96	n	3
+4084	TALENT	talento	talent	8.2	n	1742
+4086	FREEDOM	libertà	freedom	7.52	n	953
+4088	SEAT	sedile	seat	4.24	n	1597
+4089	SUCCESS	successo	success	7.56	n	1725
+4091	RESTAURANT	ristorante	restaurant	5.88	n	1485
+4092	TRAITOR	traditore	traitor	9.32	n	1811
+4093	AFFECTION	affetto	affection	6.12	n	30
+4094	ART	arte	art	8.12	n	113
+4095	SCIENCE	scienza	science	7.04	n	1563
+4096	LONELY	solitario	lonely	8.12	a	1643
+4097	LEADER	leader	leader	9.72	n	934
+4099	ELEGANT	elegante	elegant	7.84	a	575
+4103	GROUP	gruppo	group	6	n	816
+4104	BRUTAL	brutale	brutal	9.64	a	240
+4105	FABRIC	tessuto	fabric	7.52	n	1784
+4106	STIFF	teso	stiff	9.36	a	1782
+4107	LIVELY	vivace	lively	5.6	a	1930
+4108	CELLAR	cantina	cellar	5.76	n	294
+4109	CELL (BIOLOGY)	cellula	cell	9.52	n	345
+4110	CANCER (DISEASE)	cancro	cancer	11.04	n	284
+4112	COMFORT	comfort	comfort	8.56	n	418
+4113	OPINION	opinione	opinion	8.64	n	1181
+4114	INDUSTRY	industria	industry	8.24	n	864
+4115	DESTRUCTION	distruzione	destruction	8.64	n	542
+4116	COTTAGE	casetta	cottage	3.96	n	330
+4117	CORRIDOR	corridoio	corridor	4.48	n	453
+4120	REWARD	ricompensa	reward	8.16	n	1464
+4121	SLIME	bava	slime	6.24	n	187
+4122	AGONY	agonia	agony	9.4	n	43
+4132	COD	merluzzo	cod	6.48	n	1058
+4133	DAGGER	pugnale	dagger	6.84	n	1401
+4134	FAWN	cerbiatto	fawn	5.48	n	350
+4136	MEDAL	medaglia	medal	5.92	n	1041
+4140	RIFLE	carabina	rifle	9.833333333333334	n	307
+4144	TRACTOR	trattore	tractor	5.48	n	1819
+4147	CEDAR	cedro	cedar	8.666666666666666	n	344
+4150	BAGPIPE	cornamusa	bagpipe	9.12	n	447
+4158	CORK	sughero	cork	8.08	n	1727
+4162	SKYSCRAPER	grattacielo	skyscraper	6.64	n	806
+4163	SLIPPER	ciabatta	slipper	4.04	n	368
+4164	TUNA	tonno	tuna	5.64	n	1798
+4165	YACHT	yacht	yacht	9.565217391304348	n	1940
+4179	CUBE	cubo	cube	6.36	n	477
 419	SEVERE	grave	severe	6.76	a	808
 420	FOREST	foresta	forest	5.44	n	694
 425	BE LATE	ritardato	delayed	9.92	a	1487
@@ -1012,6 +1085,7 @@ CONCEPTICON_ID	CONCEPTICON_GLOSS	ITALIAN	ENGLISH	ITALIAN_AOA_MEAN	ITALIAN_POS	LI
 964	WOOL	lana	wool	5.64	n	920
 965	WORLD	mondo	world	4.72	n	1086
 968	ACORN	ghianda	acorn	7.84	n	756
+972	BE ABLE	capace	capable	5.8	a	297
 974	TOBACCO	tabacco	tobacco	9.04	n	1737
 975	SPINACH	spinacio	spinach	4.88	n	1678
 977	ARROW	freccia	arrow	5.44	n	708

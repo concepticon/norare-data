@@ -2,10 +2,11 @@ CONCEPTICON_ID	CONCEPTICON_GLOSS	ENGLISH	SENSES	LINE_IN_SOURCE
 1097	ABANDON	abandon (V)	to stay;to destroy	1
 1251	BELLY	abdomen	belly	2
 2527	ABILITY	ability	able;to know;strong;luck	4
-972	BE ABLE	may	able;to know	3807
+972	BE ABLE	capable	able	855
 3866	ABORTION	abortion	sick	12
 1741	ABOVE	over	top	4262
 303	ABSTAIN FROM FOOD	abstain (V)	obstacle;to endure	21
+4082	ABUNDANCE	abundance	big;many	25
 1953	ABUSE	abuse (V)	to curse	27
 1542	ACCOMPANY	accompany (V)	to follow;to help;together	37
 1814	ACCUSE	accuse (V)	to curse;to deceive	46
@@ -22,6 +23,7 @@ CONCEPTICON_ID	CONCEPTICON_GLOSS	ENGLISH	SENSES	LINE_IN_SOURCE
 902	ADULTERY	adultery	to play	88
 290	ADZE	adze	knife;to beat	93
 2214	AFFAIR	affair	to work;to make	96
+4093	AFFECTION	affection	luck;to guard;to want	98
 1419	FEAR (BE AFRAID)	fear (V)	to fear;to shake;to praise;to follow	2252
 1685	AFTER	after	back;time;behind;to follow	106
 2093	AFTERWARDS	afterwards	to follow;time	108
@@ -61,6 +63,7 @@ CONCEPTICON_ID	CONCEPTICON_GLOSS	ENGLISH	SENSES	LINE_IN_SOURCE
 1648	ANVIL	anvil	metal	202
 1000	ANXIETY	anxiety	to fear;shame	203
 3869	ANXIOUS	anxious	grief;to think	204
+4149	APARTMENT	apartment	house	207
 1076	EMERGE (APPEAR)	emerge (V)	big;top;high;side;to make;to swell;wide;to wake;to grow	7069
 1017	APPEARANCE	appearance	face;shape;to shine;to measure	213
 1320	APPLE	apple	fruit	215
@@ -139,6 +142,7 @@ CONCEPTICON_ID	CONCEPTICON_GLOSS	ENGLISH	SENSES	LINE_IN_SOURCE
 958	WILD ANIMAL	beast	meat;wolf	428
 1665	BEAT	beat (V)	foot;to beat;to throw;to shake;to destroy;to break;to pierce;wound;to cut	430
 1427	BEAUTIFUL	beautiful	beautiful;to shine;good;strong;healthy;to love	436
+4051	BEAUTY	beauty	shame;shape	439
 1194	BEAVER	beaver	marten	440
 1157	BECAUSE	because	to make;shape	441
 1990	BECOME	become (V)	to be;to stand;to open;to put;to make;able	442
@@ -183,6 +187,7 @@ CONCEPTICON_ID	CONCEPTICON_GLOSS	ENGLISH	SENSES	LINE_IN_SOURCE
 1403	BITE	bite (V)	mouth;to bite;to cut;to eat;to destroy;to drink	536
 887	BITTER	bitter	bitter;liver;to scrape;sour;to rot	540
 163	BLACK	black	dark;red;black;to paint;coal	541
+4127	BLACKBIRD	blackbird	bird	546
 1001	BLACKSMITH	blacksmith	to work	548
 1746	BLADDER	urinary bladder	bubble;genitals;urine	6653
 381	BLAME	blame	to curse	552
@@ -261,6 +266,7 @@ CONCEPTICON_ID	CONCEPTICON_GLOSS	ENGLISH	SENSES	LINE_IN_SOURCE
 2409	BROWN	brown	red;dark	741
 1148	BRUISE	bruise (V)	to scrape;bad	743
 3109	BRUSH (TEETH)	brush (V)	to rub;to sweep;to comb	744
+4104	BRUTAL	brutal	bad;dark	750
 3689	BUBBLE	bubble	foam;bubble	751
 2052	BUCKET	bucket	vessel;to scoop	756
 2040	BUCKWHEAT	buckwheat	grass;grain	761
@@ -290,6 +296,7 @@ CONCEPTICON_ID	CONCEPTICON_GLOSS	ENGLISH	SENSES	LINE_IN_SOURCE
 757	BUTTON	button	obstacle	816
 1869	BUY	buy (V)	debt;to move;to search	817
 774	CABBAGE	cabbage	vegetable	822
+4153	CABIN	cabin	house	823
 3283	CAGE	cage	obstacle;sheath;fence;net	824
 2408	CAKE	cake	grain	826
 2867	CALCULATE	calculate (V)	to think;to count;to write	830
@@ -299,7 +306,7 @@ CONCEPTICON_ID	CONCEPTICON_GLOSS	ENGLISH	SENSES	LINE_IN_SOURCE
 1084	CALL	call (V)	name;to speak;to call;noise;relative	834
 715	SHOUT	call out (V)	noise	835
 258	CALM	calm	light;luck;to make	838
-1871	CAMEL	camel	pig;deer	840
+1871	CAMEL	dromedary	deer	1843
 1105	CAMP	camp	house;place	841
 1273	CANDLE	candle	to shine	845
 874	CANDY	candy	dense	846
@@ -325,17 +332,19 @@ CONCEPTICON_ID	CONCEPTICON_GLOSS	ENGLISH	SENSES	LINE_IN_SOURCE
 2247	CATERPILLAR	caterpillar	snake;to crawl;worm	908
 1153	CATTLE	cattle	cow;cattle	909
 860	CAUSE	lawsuit	to curse;to fear;debt	3477
-1155	CAVE	cave	hole;mouth;mountain	915
+1155	CAVE	cavern	hole	916
 1928	CEASE	cease (V)	end;obstacle;bad;old	918
-3929	BRAZILIAN CEDAR	cedar	tree	920
+4147	CEDAR	cedar	tree	920
 769	ROOF	ceiling	house;stick	922
+4108	CELLAR	cellar	hole;house	925
 3284	GRAVEYARD	cemetery	to die	926
 1974	CENTIPEDE	centipede	insect;snake	927
 491	CENTER	centre	middle;hole	929
 509	CERTAIN	certainly	big	935
 2363	CHAFF (HUSK)	chaff	dust;straw;skin;grain;to throw	937
 1627	CHAIN	chain	circle	939
-1476	CHAIR	seat	to sit;chair	5336
+1476	CHAIR	throne	chair	6348
+4130	CHALK	chalk	earth	941
 1264	CHANGE	change (V)	to change;to move;debt	944
 2423	CHANNEL	channel	ravine;valley;river;obstacle	946
 1024	CHARACTER	character	to think	948
@@ -347,7 +356,7 @@ CONCEPTICON_ID	CONCEPTICON_GLOSS	ENGLISH	SENSES	LINE_IN_SOURCE
 3055	SWINDLE	cheat (V)	to deceive	961
 1975	CHECK	check	obstacle	962
 1730	CHEEK	cheek	cheek;face;side	964
-1976	MERRY	cheerful	luck;to love;to play	967
+4037	CHEERFUL	cheerful	luck;to love;to play	967
 1569	CHEESE	cheese	beer;milk	969
 2765	CHERRY	cherry	fruit	972
 1592	CHEST	chest	belly;breast;vessel	975
@@ -359,6 +368,7 @@ CONCEPTICON_ID	CONCEPTICON_GLOSS	ENGLISH	SENSES	LINE_IN_SOURCE
 2483	COLD (OF WEATHER)	chilly	cold;sick;wind	986
 1305	CHIMNEY	chimney	hole	987
 1510	CHIN	chin	face;mouth	988
+4131	CHIPMUNK	chipmunk	marten;frog	992
 1979	CHISEL	chisel	knife;to break;stick	994
 129	CHOKE	choke	obstacle;sick	997
 1750	CHOOSE	choose (V)	to take;to want;to know	999
@@ -412,6 +422,8 @@ CONCEPTICON_ID	CONCEPTICON_GLOSS	ENGLISH	SENSES	LINE_IN_SOURCE
 1446	COME	come (V)	to go;to be	1136
 581	COME BACK	return (V)	to go;to roll;to take;to twist;end	5060
 1107	GO OUT	come out (V)	to go;to flow	1143
+4112	COMFORT	comfort (V)	light;to think;luck;to love	1148
+4111	COMFORTABLE	comfortable	light;luck	1149
 1998	COMMAND	command	to speak	1151
 102	COMMON COLD (DISEASE)	common	many;together	1157
 3978	COMPANION	companion	side;together;one;to follow;to help;similar	1162
@@ -442,6 +454,7 @@ CONCEPTICON_ID	CONCEPTICON_GLOSS	ENGLISH	SENSES	LINE_IN_SOURCE
 767	CORPSE	corpse	body;grave;old;to break	1299
 1725	CORRECT (RIGHT)	correct	straight;true	1301
 242	COST	cost	debt	1306
+4116	COTTAGE	cottage	house	1308
 1850	COTTON	cotton	grass;cloth	1309
 3099	SOFA	couch	chair	1312
 879	COUGH	cough	noise;mucus	1313
@@ -459,7 +472,8 @@ CONCEPTICON_ID	CONCEPTICON_GLOSS	ENGLISH	SENSES	LINE_IN_SOURCE
 1830	CRANE	crane	bird	1355
 96	CRAWL	crawl (V)	to crawl;to move	1360
 467	CRAYFISH	crayfish	insect	1361
-1899	MAD	insane	silly;sick	3238
+1899	MAD	crazy	sick;grief;silly;to tire	1362
+4182	CREATE	create (V)	to make;host;to bear	1364
 990	CREEK (TIDAL)	creek	to bend	1366
 3215	CREEP	creep (V)	wide;slippery;to crawl	1367
 2354	CRICKET	cricket	insect	1375
@@ -476,6 +490,7 @@ CONCEPTICON_ID	CONCEPTICON_GLOSS	ENGLISH	SENSES	LINE_IN_SOURCE
 500	CRUEL	cruel	bad;to curse;to endure;strong	1404
 1520	CRUSH	crush (V)	to cut;to destroy;to press;to grind;to rub;to break;to beat	1413
 1839	CRY	weep (V)	tear;to weep;to cry;to pour	6835
+4039	CRYSTAL	crystal	ice;salt;ornament	1420
 74	PUPPY	cub	child;marten	1422
 2934	CUCKOO	cuckoo	bird	1424
 496	CUCUMBER	cucumber	vegetable	1425
@@ -492,7 +507,8 @@ CONCEPTICON_ID	CONCEPTICON_GLOSS	ENGLISH	SENSES	LINE_IN_SOURCE
 1432	CUT	cut	road;wound	1464
 355	CUT DOWN	fell (V)	to cut;to fall	2267
 3243	CYPRESS	cypress	tree;grass	1476
-2947	DAMAGE (INJURY)	injury	bad	3231
+4133	DAGGER	dagger	knife	1477
+2947	DAMAGE (INJURY)	harm	to destroy;bad	2882
 1116	DAMAGE	damage (V)	to destroy;to break;bad;to die	1483
 2998	DAMP	damp	wet;dirt	1487
 1879	DANCE	dance	to dance;to play;devil	1489
@@ -546,6 +562,7 @@ CONCEPTICON_ID	CONCEPTICON_GLOSS	ENGLISH	SENSES	LINE_IN_SOURCE
 2117	DESIRE	desire (V)	to love;to think;to search;to want;to speak;to praise	1619
 1775	TABLE	desk	chair	1621
 2715	DESPISE	despise (V)	anger;to deceive;to curse	1622
+4115	DESTRUCTION	destruction	to cut	1631
 3917	DEVIL	devil	devil	1643
 1977	DEW	dew	liquid;wet;ice	1647
 3878	DIAMOND	diamond	stone	1649
@@ -561,7 +578,7 @@ CONCEPTICON_ID	CONCEPTICON_GLOSS	ENGLISH	SENSES	LINE_IN_SOURCE
 1833	DINNER (SUPPER)	dinner	to eat	1686
 3697	DIP	dip (V)	to paint;to sink;dirt;wet	1687
 3427	DIRECTION	direction	side;straight	1694
-25	DIRT	filth	dirt;liquid	2318
+25	DIRT	dirt	dirt;dust;mucus;to smear;liquid;rust;swamp	1695
 1230	DIRTY	dirty	dirt;wet;earth	1697
 485	DISAPPEAR	disappear (V)	grave;to stay;empty;free;dark	1700
 1986	DISEASE	illness	sick;wart;bad;to rot	3153
@@ -594,6 +611,7 @@ CONCEPTICON_ID	CONCEPTICON_GLOSS	ENGLISH	SENSES	LINE_IN_SOURCE
 2352	DRAGONFLY	dragon-fly	insect	1807
 2001	PAINTING	draw (V)	to beat;to write;to rub;to scoop;to bend;to scrape	1809
 1911	DRAW (WATER)	draw water (V)	to scoop;vessel	1816
+4072	DRAWER	drawer	vessel	1818
 2374	DREAM	dream	dream;to sleep	1823
 1920	DREAM (SOMETHING)	dream (V)	dream;to sleep	1824
 474	DRESS	dress	clothes	1827
@@ -618,7 +636,7 @@ CONCEPTICON_ID	CONCEPTICON_GLOSS	ENGLISH	SENSES	LINE_IN_SOURCE
 2057	DUNG (ANIMAL FAECES)	manure	dirt;mucus	3758
 2297	DUSK	twilight	dark	6572
 2	DUST	dust	dust;coal;earth;smoke;wind;dirt	1881
-3471	OBLIGATION (DUTY)	duty	debt;able	1884
+3471	OBLIGATION (DUTY)	responsibility	to endure	5047
 363	DWELL (LIVE, RESIDE)	dwell (V)	to put;to be;to sit	1887
 157	DYE	dye (V)	to paint;to sink	1890
 3416	EVERY (EACH)	each	pronoun;all;one;together	1891
@@ -634,12 +652,14 @@ CONCEPTICON_ID	CONCEPTICON_GLOSS	ENGLISH	SENSES	LINE_IN_SOURCE
 2285	ECLIPSE	eclipse	dark	1918
 863	EDGE	edge	edge;side;fringe;mouth;sharp;head;end;stick;shore;thorn;front	1919
 1013	FRESHWATER EEL	eel	fish	1926
+2525	LABOUR (EFFORT)	effort	strong;to make;to work	1929
 744	EGG	egg	egg;nit;circle;skin;grain;nest;child;stone	1930
 1146	AUBERGINE	egg-plant	vegetable	1933
 1705	EIGHT	eight	eight	1935
 981	ELBOW	elbow	joint;to bend;bone;hand	1939
 1759	OLDER BROTHER	elder brother	host;relative	1941
 1758	OLDER SISTER	elder sister	relative	1945
+4099	ELEGANT	elegant	good	1952
 1290	ELEPHANT	elephant	elephant	1954
 2936	ELEVATION	elevation	top	1957
 1772	ELK	elk	goat;deer	1959
@@ -653,6 +673,7 @@ CONCEPTICON_ID	CONCEPTICON_GLOSS	ENGLISH	SENSES	LINE_IN_SOURCE
 742	END (OF SPACE)	end	below;mouth;end;sign;edge;side;back	2000
 833	ENDURE	endure (V)	sick;to endure;to stand;anger;to love	2008
 1358	ENEMY	enemy	devil;together;war;to meet;to take;bad	2010
+3972	EXCITED	energetic	anger;strong	2011
 1881	ENOUGH	enough	good;many;end;full	2021
 749	ENTER	go in (V)	deep;to go	2701
 2277	WHOLE	entire	body;end;full;together	2029
@@ -673,11 +694,12 @@ CONCEPTICON_ID	CONCEPTICON_GLOSS	ENGLISH	SENSES	LINE_IN_SOURCE
 1626	EXPLAIN	explain (V)	to speak;to see;to know;sign	2130
 3976	EXPLODE	explode (V)	to pierce	2133
 127	EXTINGUISH	extinguish (V)	to destroy;end;time;to hide	2147
+2209	BECOME EXTINGUISHED	extinguished	to destroy;empty;bad	2148
 1248	EYE	eye	eye;to see	2161
 3807	EYEBALL	eyeball	eye;to see	2163
 1540	EYELASH	eyelash	head;hair	2165
 17	EYELID	eyelid	skin;head;shadow	2166
-1641	SILK	fabric	hair;skin;cloth	2168
+4105	FABRIC	fabric	hair;skin;cloth	2168
 1560	FACE	face	cheek;face;body;skin;nose;similar;front	2172
 2704	FADE (LOOSE COLOR)	fade (V)	to wither;end;skin;old;to drive;sick	2175
 3861	FAIL	fail (V)	bad;to deceive;thief	2180
@@ -687,7 +709,7 @@ CONCEPTICON_ID	CONCEPTICON_GLOSS	ENGLISH	SENSES	LINE_IN_SOURCE
 1106	FALL ASLEEP	fall asleep (V)	to sleep	2189
 1280	FALL	fall down (V)	to fall	2191
 2894	TUMBLE (FALL DOWN)	tumble (V)	to fall	6536
-3069	FALSE	fraud	to deceive	2520
+3069	FALSE	false	to deceive	2205
 865	FAME	fame	to know;to speak	2208
 194	FAMILY	family	group;house;grain;village	2209
 199	FAMINE	famine	hunger	2210
@@ -705,7 +727,8 @@ CONCEPTICON_ID	CONCEPTICON_GLOSS	ENGLISH	SENSES	LINE_IN_SOURCE
 1055	FATHER-IN-LAW	father-in-law	relative	2240
 81	FATHOM	fathom	measure;hand;wide;long	2242
 1140	FATIGUE	fatigue	to tire	2243
-134	FAULT	guilt	bad;debt;to curse	2816
+134	FAULT	fault	bad;wound;to curse	2245
+4134	FAWN	fawn	deer	2250
 131	FESTIVAL	feast	to play;to make;to give;face;luck;ornament;god	2253
 1201	FEATHER	feather	hair;feather;wing;to fly;skin;bird;neck	2254
 1601	WEAK	feeble	slow;to tire	2259
@@ -727,6 +750,7 @@ CONCEPTICON_ID	CONCEPTICON_GLOSS	ENGLISH	SENSES	LINE_IN_SOURCE
 3407	FILE (TOOL)	file	to scrape;to rub;knife	2307
 3113	FILE (SOMETHING)	file (V)	to pierce;to touch;to rub;sharp;to scrape	2308
 2006	FILL	fill (V)	full;group;obstacle	2311
+4124	FILTH	filth	dirt;liquid	2318
 213	FIN	fin	flat;clothes;tail	2320
 719	FIND	found (V)	to melt	2506
 218	FINE (PENALTY)	fine (V)	war	2323
@@ -773,6 +797,7 @@ CONCEPTICON_ID	CONCEPTICON_GLOSS	ENGLISH	SENSES	LINE_IN_SOURCE
 256	FOOD	food	to eat;grain;fat;belly;fruit	2454
 1518	STUPID	foolish	silly;to laugh;dumb;bad;anger;grief	2457
 318	FOOTPRINT	track	back;to go;foot	6454
+4065	FOR	for	good;shape	2464
 83	FORBID	forbid (V)	obstacle;to fear;silly;to guard	2466
 2818	FORD (CROSSING)	ford	river;shallow;to go;wet	2472
 446	LOWER ARM	forearm	joint;bone;foot	2475
@@ -785,12 +810,14 @@ CONCEPTICON_ID	CONCEPTICON_GLOSS	ENGLISH	SENSES	LINE_IN_SOURCE
 1302	FORK	fork	fork;tree;to divide	2489
 3747	SHAPE	form	shape;thing;face;side;to measure	2493
 3004	FORMER	former	old	2495
+103	FORNICATE	fornicate (V)	to love	2496
 2912	FORWARD	forward	to run;front	2502
 1500	FOUR	four	four	2508
 265	FOWL	fowl	bird;feather	2509
 1312	FOX	fox	wolf;marten	2511
 376	FRAGRANT	fragrant	taste;to smell	2517
 2624	FRAME	frame	obstacle;fence;door;vessel;circle;stick	2518
+4081	FRAUD	fraud	to deceive	2520
 530	FRECKLE	freckle	rust;spot	2522
 2316	FREE	free	free;clean;hunger	2523
 1431	FREEZE	freeze (V)	cold;dense;hard;ice	2528
@@ -804,8 +831,10 @@ CONCEPTICON_ID	CONCEPTICON_GLOSS	ENGLISH	SENSES	LINE_IN_SOURCE
 1507	FRUIT	fruit	fruit;grain;leaf;to hang;to mow;vegetable;grass	2553
 991	FRY	fry (V)	to boil;to roast;to burn	2557
 1429	FULL	full	full;end;to eat;many;to pour;wide	2561
+4062	FUN	fun	shame;luck;to laugh;to tire;to love	2569
 641	MUSHROOM	fungus	mushroom;sour;grass	2571
 2602	FUNNEL	funnel	door;vessel	2572
+4038	FUNNY	funny	to laugh	2573
 580	FUR	fur	hair;skin;thorn	2574
 1794	FURROW	furrow	river;sign;obstacle	2579
 2427	FUTURE	future	time	2586
@@ -827,7 +856,7 @@ CONCEPTICON_ID	CONCEPTICON_GLOSS	ENGLISH	SENSES	LINE_IN_SOURCE
 1646	GIRL	girl	woman;grain;child	2646
 1447	GIVE	give (V)	sacrifice;to give;debt;to take;many;to put;to change;to send	2648
 1696	SURRENDER	give up (V)	particle;end;shame	2650
-1495	HAPPY	glad	luck;heart;to love	2653
+1495	HAPPY	joyful	to laugh	3346
 604	GLASS	glass	ice;ornament	2659
 1069	GLUE	glue	liquid;to adhere;to swell;dirt;beer	2679
 2750	GLUTINOUS RICE	glutinous rice	grain	2681
@@ -871,6 +900,7 @@ CONCEPTICON_ID	CONCEPTICON_GLOSS	ENGLISH	SENSES	LINE_IN_SOURCE
 1033	GRIND	grind (V)	to grind;to rub;to beat;to scrape;to destroy;to break	2775
 2459	GRINDSTONE	grindstone	sharp;knife	2777
 2159	GROUND	ground	earth;field;grave;root;road	2788
+4103	GROUP	group	group;village	2792
 479	GROW	grow (V)	flat;wide;to grow;to be;many;to bear;high;big;wet;forest	2796
 3679	GROWL	growl (V)	noise	2797
 3011	GRUB	grub	worm	2800
@@ -879,6 +909,7 @@ CONCEPTICON_ID	CONCEPTICON_GLOSS	ENGLISH	SENSES	LINE_IN_SOURCE
 1932	GUESS	guess (V)	to measure;to guard;sign	2813
 1782	GUEST	guest	guest;far;relative;to meet	2814
 43	LEAD (GUIDE)	guide (V)	to take	2815
+4125	GUILT	guilt	bad;debt;to curse	2816
 1682	GUILTY	guilty	bad	2817
 950	SEAGULL	gull	bird	2818
 1798	GUNPOWDER	gunpowder	salt	2823
@@ -898,7 +929,7 @@ CONCEPTICON_ID	CONCEPTICON_GLOSS	ENGLISH	SENSES	LINE_IN_SOURCE
 2926	HARDLY	hardly	particle	2878
 1190	HARE	hare	marten;to run	2879
 1610	PROSTITUTE	harlot	woman	2881
-44	INJURE	harm	to destroy;bad	2882
+44	INJURE	harm (V)	bad;to curse;thief;to destroy	2883
 2597	HARP	harp	music	2888
 2545	HARROW (TOOL)	harrow	plough	2890
 3327	AUTUMN OR HARVEST SEASON	harvest	time;year;to mow;to take	2894
@@ -934,6 +965,7 @@ CONCEPTICON_ID	CONCEPTICON_GLOSS	ENGLISH	SENSES	LINE_IN_SOURCE
 2542	HERB	herb	devil;grass	2968
 2885	HERD (SOMETHING)	herd	to guard;many;deer;horse	2969
 263	HERDSMAN	herdsman	meadow	2971
+4175	HERO	hero	good;person	2972
 758	HERON	heron	bird	2973
 3629	HESITATE	hesitate (V)	obstacle;grief	2976
 162	HICCOUGH	hiccup	noise	2981
@@ -972,6 +1004,7 @@ CONCEPTICON_ID	CONCEPTICON_GLOSS	ENGLISH	SENSES	LINE_IN_SOURCE
 822	HOW MANY	how many	pronoun	3081
 526	HOWL	howl (V)	to cry;to weep;noise	3082
 683	PERSON	human being	thing	3090
+4069	HUMBLE	humble	rough;shame	3092
 534	HUMP	hump	back;little;to bend	3101
 1634	HUNDRED	hundred	hundred;many;ten	3105
 1864	HUNGER	hunger	hunger	3106
@@ -1000,6 +1033,7 @@ CONCEPTICON_ID	CONCEPTICON_GLOSS	ENGLISH	SENSES	LINE_IN_SOURCE
 3356	INCENSE	incense	to smell	3190
 1041	INCREASE	increase (V)	big;healthy;many;to bear;to swell;to take	3200
 1289	BABY	infant	child;to bear	3212
+4044	INFORMATION	information	to send	3223
 2705	INHALE	inhale (V)	to drink;to suck;to live;taste	3225
 3664	INHERIT	inherit (V)	to follow	3226
 2643	INK	ink	liquid;to paint	3232
@@ -1011,6 +1045,7 @@ CONCEPTICON_ID	CONCEPTICON_GLOSS	ENGLISH	SENSES	LINE_IN_SOURCE
 2916	INSTANTLY (IMMEDIATELY)	instantly	time;quick	3253
 1361	TOOL	instrument	thing	3258
 3204	INSULT	insult (V)	to curse	3260
+4087	INTELLIGENCE	intelligence	to know;to think	3262
 2530	SMART	intelligent	to think;to know	3263
 1162	INTENTION	intention	to speak;to think;to want	3268
 2062	INTEREST	interest	to want	3271
@@ -1042,6 +1077,7 @@ CONCEPTICON_ID	CONCEPTICON_GLOSS	ENGLISH	SENSES	LINE_IN_SOURCE
 1829	JUMP	jump (V)	to jump;to run;to fly	3352
 3808	JUNGLE	jungle	forest;field	3355
 84	JUST	just	true	3358
+4049	JUSTICE	justice	true	3360
 39	KEEN	keen	sharp	3363
 1477	KEEP	keep (V)	to guard;to press;to carry;to stay;to bind	3365
 854	KETTLE	kettle	vessel;metal	3375
@@ -1128,6 +1164,7 @@ CONCEPTICON_ID	CONCEPTICON_GLOSS	ENGLISH	SENSES	LINE_IN_SOURCE
 842	LIQUOR	liquor	beer;to flow;to drink	3599
 1608	LISTEN	listen (V)	to hear;to know;to speak	3602
 1246	SMALL	little	little;thin;child	3608
+4107	LIVELY	lively	anger;quick	3612
 1224	LIVER	liver	liver;belly	3613
 631	LIVESTOCK	livestock	debt	3614
 632	LIZARD	lizard	lizard;worm;snake;fish	3616
@@ -1136,6 +1173,7 @@ CONCEPTICON_ID	CONCEPTICON_GLOSS	ENGLISH	SENSES	LINE_IN_SOURCE
 810	LOCUST	locust	insect;worm	3631
 1803	WOOD	log	stick;tree	3635
 187	LOIN	loins	body;liver;foot	3636
+4096	LONELY	lonely	one;barren	3638
 1203	LONG	long	far;high;long;to stand;wide;big	3639
 3473	LONG (FOR SOMETHING)	long for (V)	to love;to want	3641
 1819	LOOK	look at (V)	to see	3649
@@ -1192,6 +1230,7 @@ CONCEPTICON_ID	CONCEPTICON_GLOSS	ENGLISH	SENSES	LINE_IN_SOURCE
 1506	MEASURE	measure	basket;measure;to count;together;wide;vessel;middle;to reach;to bend	3817
 634	MEAT	meat	meat;to eat;new;body;mushroom;deer	3824
 1831	MEET	meet (V)	group;obstacle;to meet;to reach;to go;shape;together;side	3831
+4054	MELODY	melody	music	3834
 507	MELON	melon	vegetable	3835
 2334	MELT	melt (V)	to boil;to melt;to pour;warm	3836
 2424	MEMBER	member	joint	3837
@@ -1199,6 +1238,7 @@ CONCEPTICON_ID	CONCEPTICON_GLOSS	ENGLISH	SENSES	LINE_IN_SOURCE
 2243	REPAIR	mend (V)	to make;to roll	3844
 766	MENSTRUATION	menstruation	dirt	3845
 1082	MERCHANT	merchant	debt	3848
+1976	MERRY	merry	to play;to love	3853
 2961	MESSAGE	message	to send;to speak	3857
 2244	METAL	metal	metal;red	3858
 3971	METHOD	method	shape;body	3860
@@ -1217,9 +1257,11 @@ CONCEPTICON_ID	CONCEPTICON_GLOSS	ENGLISH	SENSES	LINE_IN_SOURCE
 161	MISS (A TARGET)	miss (V)	bad;to tire;to deceive;grief;anger;light;dark	3899
 867	GLOVE	mitten	hand;clothes	3904
 2017	MIX	mix (V)	spoon;to eat;to mix;to destroy;to deceive;to press;boat	3905
+4053	MODEST	modest	shame	3917
 143	HUMID	moist	wet;swamp	3919
 28	MOISTEN	moisten (V)	to sink;wet;to wash;swamp;dirt	3920
 1049	MOLAR TOOTH	molar	cheek;tooth;thorn	3922
+4075	MOMENT	moment	time	3928
 1559	MONEY	money	debt	3930
 3677	MONGOOSE	mongoose	marten	3931
 1350	MONKEY	monkey	monkey	3932
@@ -1247,6 +1289,7 @@ CONCEPTICON_ID	CONCEPTICON_GLOSS	ENGLISH	SENSES	LINE_IN_SOURCE
 640	MUD	mud	brick;dirt;swamp;to adhere	3987
 890	MULE	mule	barren	3993
 845	MURDER	murder (V)	to die	3997
+3871	MURDERER	murderer	thief	3998
 1004	MUSCLE	muscle	meat;sinew;hand	4000
 642	MUSIC	music	music	4002
 3181	MUSTARD	mustard	grass	4008
@@ -1304,6 +1347,7 @@ CONCEPTICON_ID	CONCEPTICON_GLOSS	ENGLISH	SENSES	LINE_IN_SOURCE
 3137	OAR	oar	spoon;boat;stick;vessel;to mix	4155
 1712	OATH	oath	anger;to curse;to meet	4156
 60	OAT	oats	grain;vegetable	4157
+4102	OBEDIENT	obedient	shame	4158
 1635	OBEY	obey (V)	slave;to endure;to follow	4159
 1764	OBSCURE	obscure	dark	4166
 1842	OBSTINATE	obstinate	hard;to make;bad;to want	4171
@@ -1311,10 +1355,11 @@ CONCEPTICON_ID	CONCEPTICON_GLOSS	ENGLISH	SENSES	LINE_IN_SOURCE
 645	OCEAN	ocean	water	4180
 2581	OCTOPUS	octopus	shellfish	4181
 600	STRANGE	odd	one	4182
-3704	ODOR (SMELL)	odor	to smell;dirt	4183
+3704	ODOR (SMELL)	stench	smoke	5912
 557	OFFEND	offend (V)	grief;to curse;shame	4188
 1103	SACRIFICE	offering	sacrifice;to give;to love	4192
 2430	OFFICE	office	house;to make;person	4193
+4176	OFFICER	officer	head;person	4194
 3361	OFFICIAL	official	person;slave	4195
 1801	CHILD (DESCENDANT)	offspring	child;to follow;wet;grain;root	4197
 1852	OFTEN	often	time	4198
@@ -1347,6 +1392,7 @@ CONCEPTICON_ID	CONCEPTICON_GLOSS	ENGLISH	SENSES	LINE_IN_SOURCE
 1783	PAIN	pain	bitter;sick;weak	4302
 3122	PAINT (SOMETHING)	paint (V)	to paint;to write;liquid;red;to smear;to rub	4305
 3303	PICTURE (PAINTING)	painting	to write	4306
+4059	PALACE	palace	person;house	4308
 540	PALATE	palate	throat;neck	4309
 1183	PALM OF HAND	palm of hand	hand;flat	4314
 31	PAN	pan	vessel;metal	4316
@@ -1356,12 +1402,13 @@ CONCEPTICON_ID	CONCEPTICON_GLOSS	ENGLISH	SENSES	LINE_IN_SOURCE
 779	PART	part	to cut;to divide;body;together	4334
 3681	PARTRIDGE	partridge	bird	4342
 1951	PASS	pass	road;shore;hole	4343
+4060	PASSION	passion	to want	4353
 1880	PASSIONATE	passionate	strong	4354
 649	PASTURE	pasture	field;meadow;place;to eat	4358
 2175	PATERNAL AUNT	paternal aunt	relative	4363
 3763	PATERNAL UNCLE	paternal uncle	father	4366
 2252	PATH	path	road;sign;obstacle	4367
-3375	PATIENT (SICK PERSON)	patient	sick;to stand	4368
+3884	PATIENT	patient	sick;to stand	4368
 2988	PATTERN	pattern	ornament;similar;shape;sign;face;to follow	4371
 2965	PAW	paw	hand;foot;below	4373
 718	PAY	pay (V)	debt;to count;to move;to give;to take	4375
@@ -1379,6 +1426,7 @@ CONCEPTICON_ID	CONCEPTICON_GLOSS	ENGLISH	SENSES	LINE_IN_SOURCE
 472	PELICAN	pelican	bird	4404
 3232	PELT	pelt	skin	4407
 794	PEN	pen	house;obstacle;fence	4408
+390	PUNISHMENT	penalty	to curse	4409
 1222	PENIS	penis	genitals;person;urine;edge;thorn	4413
 1385	PEPPER	pepper	bitter	4417
 544	SPICY	peppery	bitter	4418
@@ -1425,6 +1473,7 @@ CONCEPTICON_ID	CONCEPTICON_GLOSS	ENGLISH	SENSES	LINE_IN_SOURCE
 2024	PLOT	plot	house;field	4559
 2154	PLOUGH (INSTRUMENT)	plough	plough;to plough;to cut;knife;vehicle	4560
 1921	PLOUGH	plough (V)	to plough;plough;to scrape	4561
+4063	PLUM	plum	fruit	4568
 3670	PLUNDER	plunder	thief	4571
 1851	POCKET	pocket	clothes	4578
 541	POETRY	poetry	name	4580
@@ -1445,12 +1494,14 @@ CONCEPTICON_ID	CONCEPTICON_GLOSS	ENGLISH	SENSES	LINE_IN_SOURCE
 2951	POUCH	pouch	clothes;vessel	4630
 354	POUND	pound (V)	to beat;to rub;to destroy	4632
 1487	POUR	pour (V)	to melt;to pour;to flow;rain;to wash;to sink;to scatter;to shake	4633
+4066	POVERTY	poverty	little	4636
 3368	POWDER	powder	grass;dust	4637
 2526	POWER	power	able;strong;heavy	4639
 3001	POWERFUL	powerful	able;strong	4640
 3455	COMMEND	praise (V)	to praise;to curse;to love;grief	4643
 238	PRAWNS	prawn	shellfish	4644
 24	PRAY	pray (V)	devil;luck	4645
+4100	PRAYER	prayer	devil;luck	4646
 304	PREACH	preach (V)	to speak	4647
 3002	PRECIOUS	precious	expensive;to love;luck	4648
 618	PRECIPICE	precipice	ravine;shore;road;mountain;to break;low	4651
@@ -1475,12 +1526,12 @@ CONCEPTICON_ID	CONCEPTICON_GLOSS	ENGLISH	SENSES	LINE_IN_SOURCE
 2325	PULL OUT	pull out (V)	to take	4762
 864	PUMPKIN	squash (V)	to beat;to press	5847
 3649	PUNISH	punish (V)	to curse;slave;to beat;to endure	4772
-390	PUNISHMENT	punishment	to curse;to destroy;debt	4773
 1147	PURE	pure	clean;to wash;white	4779
 2452	PURPLE	purple	red	4783
 1808	PUS	pus	liquid;pus;swamp;wart;to rot;dirt	4789
 1452	PUSH	push (V)	to beat;to destroy	4790
 998	PUT	put down (V)	to bend;to fall	4800
+4178	PUZZLE	puzzle (V)	silly	4817
 1893	QUAIL	quail	bird	4819
 2945	COUNT (QUANTITY)	quantity	edge;many;wide	4821
 3302	QUARREL (VERB)	quarrel (V)	to beat;to curse;war;to destroy;anger;obstacle	4822
@@ -1512,6 +1563,7 @@ CONCEPTICON_ID	CONCEPTICON_GLOSS	ENGLISH	SENSES	LINE_IN_SOURCE
 724	READ	read (V)	to praise;to speak;to know;to think;to write	4900
 790	READY	ready	time;to make;together;to know;to send	4902
 1657	TRUE	real	to know;true	4903
+4119	REALITY	reality	true	4904
 190	MOW	reap (V)	to mow;to scrape;to cut	4906
 2968	REASON	tune (V)	good;to sing;to speak;devil;straight	6542
 2870	RECOGNIZE (SOMEBODY)	recognize (V)	to think	4923
@@ -1529,6 +1581,7 @@ CONCEPTICON_ID	CONCEPTICON_GLOSS	ENGLISH	SENSES	LINE_IN_SOURCE
 838	REMAINS	remains	bone;to stay	4993
 707	REMEMBER	remember (V)	to know;to love	4995
 880	REPEAT	repeat (V)	to change;to speak;layer;to follow;together	5007
+4098	REPUTATION	reputation	name;to guard	5021
 1828	ASK (REQUEST)	request (V)	to speak	5022
 2008	RESCUE	save (V)	free;to help;luck;to guard	5261
 1777	RESEMBLE	resemble (V)	similar;shape	5028
@@ -1536,6 +1589,7 @@ CONCEPTICON_ID	CONCEPTICON_GLOSS	ENGLISH	SENSES	LINE_IN_SOURCE
 3969	RESULT	result	to take	5054
 421	RETREAT	retreat (V)	back	5059
 495	REVENGE	revenge	debt;to speak;anger;bad	5061
+4120	REWARD	reward	to move	5069
 801	RIB	rib	side;body;bone;breast	5073
 712	RICH	wealthy	to swell	6820
 2970	RIDDLE	riddle	to speak	5080
@@ -1554,6 +1608,7 @@ CONCEPTICON_ID	CONCEPTICON_GLOSS	ENGLISH	SENSES	LINE_IN_SOURCE
 1962	ROAST (SOMETHING)	roast (V)	fire;to burn;to roast;to boil	5122
 2073	ROB (VERB)	rob	thief	5123
 3376	ROBBER	robber	thief;to deceive	5125
+4141	ROBE	robe	clothes;to weave;rope	5128
 668	ROCK	rock	stone;mountain;sand	5130
 669	RODENT	rodent	marten	5135
 827	ROLL	roll	to roll	5140
@@ -1598,6 +1653,7 @@ CONCEPTICON_ID	CONCEPTICON_GLOSS	ENGLISH	SENSES	LINE_IN_SOURCE
 3172	SCABIES	scabies	sick	5271
 2783	SCALES (MEASURE INSTRUMENT)	scales	to count;together	5275
 497	SCAR	scar	to cut;wart;wound;bad	5277
+781	FEAR (FRIGHT)	scare (V)	to drive;to fear	5281
 3033	SCARED	scared	grief;bad	5283
 3066	SCARF OR TURBAN	turban	clothes;hat	7080
 2064	SCATTER (SEEDS)	scatter (V)	to scatter;to throw;to take;wet;to shake;to fall;to destroy	5286
@@ -1613,6 +1669,7 @@ CONCEPTICON_ID	CONCEPTICON_GLOSS	ENGLISH	SENSES	LINE_IN_SOURCE
 20	SCYTHE	scythe	knife;to mow	5325
 1474	SEA	sea	river;to flow;pool	5326
 691	SEASON	season	end;time;year;joint;shape	5335
+4088	SEAT	seat	to sit;chair	5336
 1384	SECOND	second	two	5339
 1121	SECRET	secret	grave;to hide;to close;to deceive	5340
 1409	SEE	see (V)	to see;to know	5347
@@ -1626,6 +1683,7 @@ CONCEPTICON_ID	CONCEPTICON_GLOSS	ENGLISH	SENSES	LINE_IN_SOURCE
 3648	SERVE (SOMEONE)	serve (V)	spoon;to help;to guard;to make;to work;slave;to give	5376
 2797	SESAME	sesame	grain	5379
 160	SET (HEAVENLY BODIES)	set (V)	to go;below;to pierce;to put	5380
+1391	TOWN	settlement	house;to live	5399
 1704	SEVEN	seven	seven	5400
 419	SEVERE	severe	bad;heavy;hard	5403
 1457	SEW	sew (V)	to sew;to work;to pierce	5404
@@ -1673,6 +1731,7 @@ CONCEPTICON_ID	CONCEPTICON_GLOSS	ENGLISH	SENSES	LINE_IN_SOURCE
 86	SIEVE	sieve (V)	to shake	5528
 2519	SEEING (VISUAL SENSE)	sight	to see;shape	5531
 48	BE SILENT	silent	dumb;to fear;luck;to hear	5534
+1641	SILK	silk	cloth;sinew;to weave;rope	5536
 2351	SILKWORM	silkworm	insect;worm	5537
 759	SILVER	silver	metal	5540
 2971	SIN	sin	to tire;bad;to curse;thief	5544
@@ -1706,11 +1765,12 @@ CONCEPTICON_ID	CONCEPTICON_GLOSS	ENGLISH	SENSES	LINE_IN_SOURCE
 2954	SLICE	slice	flat;to divide	5616
 1324	SLIP	slide (V)	slippery;to rub;to crawl;to swim;to fall	5618
 1400	THIN (SLIM)	slimy	mucus;wet	5625
+4121	SLIME	slime	mucus;to rot;dirt	5624
 387	SLING	sling	obstacle;stick	5626
+4163	SLIPPER	slipper	shoe	5631
 3702	SLIPPERY	slippery	slippery;soft;to scrape	5632
 3076	SLOPE	slope	mountain;side;face;meadow	5635
-701	SLOW	slow	silly;slow;soft;light	5639
-2165	SLOWLY	slowly	slow;to stay;time	5640
+701	SLOW	slowly	slow;to stay;time	5640
 3613	LOWER BACK	small of back	back;liver	5647
 1054	SMALLPOX	smallpox	wart;sick;stone	5648
 2124	SMELL	smell	to smell;pus	5653
@@ -1791,7 +1851,7 @@ CONCEPTICON_ID	CONCEPTICON_GLOSS	ENGLISH	SENSES	LINE_IN_SOURCE
 1193	STEAM	steam	to roast;liquid;smoke;wind;to burn	5902
 2067	STEAM (VERB)	steam (V)	to boil;wind	5903
 2343	STEEL	steel	hard;metal	5904
-1158	STEP	steps	bridge	5922
+1158	STEP	step	bridge;foot;to go;road	5913
 2065	STEP (VERB)	step (V)	foot;to dance;to go	5914
 237	STEPFATHER	stepfather	relative	5918
 236	STEPMOTHER	stepmother	relative	5919
@@ -1799,6 +1859,7 @@ CONCEPTICON_ID	CONCEPTICON_GLOSS	ENGLISH	SENSES	LINE_IN_SOURCE
 1295	STICK	stick	stick;sharp;tree	5928
 254	STICKING	stick (V)	to adhere;to pierce;to reach;to press;to touch	5929
 3703	STICKY	sticky	dirt;slippery;to adhere	5935
+4106	STIFF	stiff	hard;sick;dense;old;to die;to fear	5936
 2919	STILL (CONTINUING)	still	light;to stand;dark	5939
 571	STING	sting	sharp;fork	5941
 1587	SMELL (STINK)	stink	smoke	5944
@@ -1832,6 +1893,7 @@ CONCEPTICON_ID	CONCEPTICON_GLOSS	ENGLISH	SENSES	LINE_IN_SOURCE
 3606	STURGEON	sturgeon	fish	6054
 1866	STUTTER	stutter (V)	dumb	6055
 1112	SUCCEED	succeed (V)	to put;to follow	6068
+4089	SUCCESS	success	war	6069
 1421	SUCK	suck (V)	breast;to suck;to bite;to drink;milk;to eat;to sink;to lick;to filter	6074
 2920	SUDDENLY	suddenly	quick;time	6079
 1101	SUFFER	suffer (V)	to endure;sick;heavy;bad;weak;to fear	6080
@@ -1868,6 +1930,7 @@ CONCEPTICON_ID	CONCEPTICON_GLOSS	ENGLISH	SENSES	LINE_IN_SOURCE
 1755	UNDRESS	take off (V)	clean;flat;to tear;to wither;to scrape;naked;to take	6197
 3654	TAKE OUT	take out (V)	spoon;to go;to scoop;to take;to pull	6198
 2937	FAIRY TALE	tale	devil;to speak	6202
+4084	TALENT	talent	luck	6203
 2708	TALK	talk	noise	6205
 711	TALL	tall	healthy;long;ripe;straight;high	6208
 3141	TAMBOURINE	tambourine	music	6211
@@ -1885,7 +1948,7 @@ CONCEPTICON_ID	CONCEPTICON_GLOSS	ENGLISH	SENSES	LINE_IN_SOURCE
 1735	TEAR (SHRED)	tear (V)	to divide;to take;to break;to tear;to cut;to scrape;sinew	6244
 1711	TELL	tell (V)	to speak;to call;to know;to measure;grief	6252
 1515	TEN	ten	ten;many	6261
-3053	TIGHT	tense	to pull;hard	6268
+4148	TENSE	tense	to pull;hard	6268
 1316	TENT	tent	house;obstacle;skin	6270
 883	TERMITE	termite	insect	6274
 2571	TRY (TEST)	test (V)	to know;to search;to touch	6280
@@ -1895,6 +1958,7 @@ CONCEPTICON_ID	CONCEPTICON_GLOSS	ENGLISH	SENSES	LINE_IN_SOURCE
 78	THAT	that	pronoun	6292
 279	THATCH	thatch (V)	roof;to cover	6294
 2887	THAW (DEW)	thaw (V)	to melt	6295
+4071	THEFT	theft	to hide;thief	6297
 2400	THEIR	their	pronoun	6298
 2921	THEN	then	big;time	6299
 1937	THERE	there	to put;to take	6300
@@ -1902,6 +1966,7 @@ CONCEPTICON_ID	CONCEPTICON_GLOSS	ENGLISH	SENSES	LINE_IN_SOURCE
 1244	THICK	thick	dense;thick;hard;to swell;rough;fat;wide	6303
 1160	THIEF	thief	to deceive	6312
 471	UPPER LEG (THIGH)	thigh	foot;bone;below;side;behind	6314
+4143	THIMBLE	thimble	vessel;to sew	6316
 2308	THIN	thin	flat;thin;light;to flow;hunger;to tire;little;to pinch;middle;to destroy	6318
 738	THING	thing	place;thing;to be;body;shape	6320
 2271	THINK	think (V)	to think;to make;heart;to know;to want;to hear;grief;to love	6321
@@ -1932,6 +1997,7 @@ CONCEPTICON_ID	CONCEPTICON_GLOSS	ENGLISH	SENSES	LINE_IN_SOURCE
 3647	TICKLE (SOMEBODY)	tickle (V)	to scrape;hand	6368
 891	TIDE	tide	to flow	6369
 846	TIGER	tiger	wolf	6380
+3053	TIGHT	tight	to bind;to pull;dense;clothes	6381
 3404	TILE	tile	brick;flat	6384
 892	TIME	time	time;to go;edge;year;to roll;obstacle;old;shape	6389
 893	TIN (METAL)	tin	metal	6396
@@ -1954,7 +2020,6 @@ CONCEPTICON_ID	CONCEPTICON_GLOSS	ENGLISH	SENSES	LINE_IN_SOURCE
 2532	TORNADO	tornado	wind	6439
 1892	TOUCH	touch (V)	to beat;to touch;to rub;to scrape;to press;to take;to destroy;to follow;to bind	6444
 1671	TOWER	tower	house;stick;stone	6447
-1391	TOWN	town	house;village;obstacle	6448
 2403	TOY	toy	to play	6449
 898	TRADE	trade	debt	6456
 900	TRAIN	train (V)	to learn;to follow	6459
@@ -1975,6 +2040,7 @@ CONCEPTICON_ID	CONCEPTICON_GLOSS	ENGLISH	SENSES	LINE_IN_SOURCE
 1638	TRUTH	truth	true;name;strong	6524
 1812	TRY	try (V)	taste;to know;to search;to touch;to tire;to want;to love;to think	6525
 2956	TUBE	tube	vessel	6528
+4164	TUNA	tuna	fish	6541
 537	TURBID	turbid	dirt;to rot	6544
 2386	TURKEY	turkey	bird	6546
 1588	TURN	turn (V)	to bend;to change;to roll;to move;back	6548
@@ -2098,6 +2164,7 @@ CONCEPTICON_ID	CONCEPTICON_GLOSS	ENGLISH	SENSES	LINE_IN_SOURCE
 1471	WINTER	winter	time;cold	6937
 1454	WIPE	wipe off (V)	to rub	6939
 2631	WIRE	wire	rope	6940
+4040	WISDOM	wisdom	to know;to speak	6941
 698	WISE	wise	to know;to guard;to see	6942
 824	WITCH	witch	devil;god	6945
 1340	WITH	with	to follow	6948

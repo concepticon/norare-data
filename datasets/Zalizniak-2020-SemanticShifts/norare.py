@@ -49,9 +49,9 @@ def map(dataset, concepticon, mappings):
             ('ENGLISH', concept.english),
             ('CONCEPTICON_ID', concept.concepticon_id),
             ('CONCEPTICON_GLOSS', concept.concepticon_gloss),
-            ('RANK', concept.attributes["rank"]),
-            ('DEGREE', concept.attributes["degree"]),
-            ('WEIGHTED_DEGREE', concept.attributes["weighted_degree"]),
+            ('RANK', data[concept.id]["RANK"]),
+            ('DEGREE', data[concept.id]["DEGREE"]),
+            ('WEIGHTED_DEGREE', data[concept.id]["WEIGHTED_DEGREE"]),
             ('LINKED_CONCEPTS', polysemy),
             ('TARGET_CONCEPTS', targets),
         ]))
