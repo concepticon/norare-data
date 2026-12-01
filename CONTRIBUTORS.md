@@ -5,10 +5,10 @@
 Period | Name
 --- | ---
 2020- | Annika Tjuka
-2020- | Robert Forkel
-2020- | Johann-Mattis List
 2024-2026 | Mira Ahmedović
 2024- | Johannes Englisch
+2020- | Robert Forkel
+2020- | Johann-Mattis List
 
 
 ## Grant information
